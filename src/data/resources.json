@@ -1863,5 +1863,15 @@
     "tags": ["react", "ui", "components", "tailwind", "library", "css"],
     "addedOn": "2025-11-15",
     "isFeatured": false
+  },
+  {
+    "id": "swavent-guides",
+    "title": "Swavent Guides",
+    "url": "https://swavent.com/en/guides",
+    "description": "Practical step-by-step guides on Shopify development, speed, SEO and store setup for store owners and developers.",
+    "category": "Learning",
+    "tags": ["shopify", "ecommerce", "guides", "tutorial"],
+    "addedOn": "2026-11-29",
+    "isFeatured": false
   }
 ]
