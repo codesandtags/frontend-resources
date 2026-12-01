@@ -222,6 +222,7 @@
 - [GraphQL Playground](https://www.graphql-yoga.com/) - Interactive GraphQL IDE. Test queries and explore schemas.
 - [JSON Formatter](https://jsonformatter.org/) - Format and validate JSON. Essential for API development.
 - [LocalTunnel](https://localtunnel.github.io/www/) - Expose localhost to the internet. Great for testing webhooks.
+- [LogBrew](https://logbrew.co/) - Error tracking for browser apps with source maps, Web Vitals, and logs and traces linked to each issue. Generous free tier, no card needed.
 - [LogRocket](https://logrocket.com/) - Session replay and frontend monitoring. See exactly what users experience.
 - [MJML](https://mjml.io/) - Framework for creating responsive emails that work across all email clients. Saves hours of email debugging.
 - [NestJS](https://nestjs.com/) - Progressive Node.js framework. Great for building scalable server-side applications.
