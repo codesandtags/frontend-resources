@@ -1629,7 +1629,7 @@
   {
     "id": "online-json-formatter",
     "title": "Online JSON Formatter",
-    "url": "https://online-json-formatter-ten.vercel.app/",
+    "url": "https://onlinejsonhub.com/",
     "description": "Free JSON formatter and validator that auto-fixes common errors, with tree and graph views, JSON compare and converters. Runs entirely in the browser, no sign-up.",
     "category": "Utilities",
     "tags": ["json", "formatter", "validator", "tool"],
