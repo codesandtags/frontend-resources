@@ -301,6 +301,7 @@
 - [Cloudflare Pages](https://pages.cloudflare.com/) - Free static site hosting. Fast global CDN included.
 - [GitHub Pages](https://pages.github.com/) - Free static site hosting. Perfect for documentation and portfolios.
 - [Netlify](https://www.netlify.com/) - All-in-one platform for JAMstack. Great for static sites and serverless functions.
+- [PreviewShip](https://previewship.com/) - Instant static preview hosting for HTML, Markdown, PDF, and frontend build folders with fixed shareable HTTPS URLs via browser, CLI, or MCP server.
 - [Railway](https://railway.app/) - Modern platform for deploying full-stack apps. Great developer experience.
 - [Vercel](https://vercel.com/) - The best platform for Next.js and React. Zero-config deployments, great DX.
 
