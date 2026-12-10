@@ -1863,5 +1863,25 @@
     "tags": ["react", "ui", "components", "tailwind", "library", "css"],
     "addedOn": "2025-11-15",
     "isFeatured": false
+  },
+  {
+    "id": "cloudbrowser-browser-sandbox",
+    "title": "Cloudbrowser Browser Sandbox",
+    "url": "https://cloudbrowser.tv/browser-sandbox",
+    "description": "Open a public URL in a temporary remote Chromium-family browser without signing in; useful for checking a fresh visit and browser-local state.",
+    "category": "Tool",
+    "tags": ["browser", "testing", "debugging", "free"],
+    "addedOn": "2026-12-11",
+    "isFeatured": false
+  },
+  {
+    "id": "the-concise-typescript-book",
+    "title": "The Concise TypeScript Book",
+    "url": "https://github.com/gibbok/typescript-book",
+    "description": "Free and open-source TypeScript book covering fundamentals through advanced concepts, with 10,300+ stars on GitHub.",
+    "category": "TypeScript",
+    "tags": ["typescript", "book", "learning", "open-source"],
+    "addedOn": "2026-10-17",
+    "isFeatured": false
   }
 ]
