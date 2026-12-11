@@ -240,6 +240,7 @@
 - [Storybook](https://storybook.js.org/) - Tool for building UI components in isolation. Essential for component-driven development.
 - [Transform Tools](https://transform.tools/) - Convert between formats (JSON, YAML, TypeScript, etc.). Incredibly useful.
 - [TypeScript Playground](https://www.typescriptlang.org/play) - Online TypeScript editor. Test TS code instantly.
+- [WarpImage SVG textPath Generator](https://warpimage.com/dev/textpath-generator) - Free browser-based SVG `<textPath>` generator for arc, circle, and wave text with a live preview, path-usage meter, and copy-paste inline SVG code.
 - [Yarn](https://yarnpkg.com/) - Fast, reliable package manager. Alternative to npm.
 
 ### Git
