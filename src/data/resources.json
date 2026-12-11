@@ -1887,5 +1887,15 @@
     "tags": ["react", "ui", "components", "tailwind", "library", "css"],
     "addedOn": "2025-11-15",
     "isFeatured": false
+  },
+  {
+    "id": "open-graph-generator-500toolbox",
+    "title": "Open Graph Generator",
+    "url": "https://www.500toolbox.com/tools/web/open-graph-generator",
+    "description": "Free tool to create Open Graph and social sharing meta tags for web pages. No signup required.",
+    "category": "Tool",
+    "tags": ["open graph", "meta tags", "seo", "social media", "html"],
+    "addedOn": "2026-12-12",
+    "isFeatured": false
   }
 ]

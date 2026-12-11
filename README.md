@@ -230,6 +230,7 @@
 - [npm trends](https://npmtrends.com/) - Compare npm package download trends. See what
 - [npms](https://npms.io/) - Better npm search. Finds packages by quality, not just popularity.
 - [NVM](https://github.com/nvm-sh/nvm) - Node Version Manager. Switch between Node versions easily.
+- [Open Graph Generator](https://www.500toolbox.com/tools/web/open-graph-generator) - Free tool to create Open Graph and social sharing meta tags for web pages. No signup required.
 - [PM2](https://pm2.keymetrics.io/) - Production process manager for Node.js. Keeps apps running forever.
 - [pnpm](https://pnpm.io/) - Fast, disk space efficient package manager. Uses symlinks to save space.
 - [PostCSS](http://postcss.org/) - Transform CSS with JavaScript plugins. Powers modern CSS tooling (Autoprefixer, Tailwind, etc.).
