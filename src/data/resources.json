@@ -1641,6 +1641,23 @@
     "isFeatured": false
   },
   {
+    "id": "autocat-dev-tools",
+    "title": "AutoCat Dev Tools",
+    "url": "https://autocatsol.com/dev/",
+    "description": "32 single-task browser utilities for JSON, regex, diff, JWT, cron, PDF, Base58 and unit conversion, all client-side with no upload, signup or install.",
+    "category": "Utilities",
+    "tags": [
+      "tools",
+      "json",
+      "regex",
+      "jwt",
+      "client-side",
+      "privacy"
+    ],
+    "addedOn": "2026-12-12",
+    "isFeatured": false
+  },
+  {
     "id": "transform-tools",
     "title": "Transform Tools",
     "url": "https://transform.tools/",
