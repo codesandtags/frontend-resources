@@ -1057,6 +1057,16 @@
     "isFeatured": false
   },
   {
+    "id": "hyperframes",
+    "title": "HyperFrames",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "description": "Render HTML, CSS and GSAP animations to MP4 video. Open source (Apache 2.0), with skills for AI coding agents.",
+    "category": "Animation",
+    "tags": ["animation", "video", "gsap"],
+    "addedOn": "2026-12-14",
+    "isFeatured": false
+  },
+  {
     "id": "css-animations-guide",
     "title": "CSS Animations Guide",
     "url": "https://learn.shayhowe.com/advanced-html-css/transitions-animations/",
