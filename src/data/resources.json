@@ -1627,6 +1627,22 @@
     "isFeatured": false
   },
   {
+    "id": "autohorse",
+    "title": "AutoHorse",
+    "url": "https://autohorse.top/en",
+    "description": "13 offline browser-side developer utilities (JSON-to-TypeScript, JWT decoder, regex tester, cron builder, Base64/SHA-256) and zero-OAuth GitHub README SVG cards.",
+    "category": "Utilities",
+    "tags": [
+      "utilities",
+      "json",
+      "jwt",
+      "regex",
+      "github"
+    ],
+    "addedOn": "2026-12-14",
+    "isFeatured": false
+  },
+  {
     "id": "json-viewer-tool",
     "title": "JSON Viewer Tool",
     "url": "https://jsonviewertool.com/",
