@@ -211,6 +211,7 @@
 
 - [Angular CLI](https://angular.io/cli) - Command-line tool for Angular. Generates code, runs tests, and builds apps.
 - [AST Explorer](https://astexplorer.net/) - Interactive tool to explore JavaScript AST. Essential for understanding how code is parsed.
+- [AutoHorse](https://autohorse.top/en) - 13 offline browser-side developer utilities (JSON-to-TypeScript, JWT decoder, regex tester, cron builder, Base64/SHA-256) and zero-OAuth GitHub README SVG cards.
 - [Can I Use](http://caniuse.com/) - Essential browser compatibility checker. Check feature support before using any CSS property.
 - [Carbon](https://carbon.now.sh/) - Create beautiful code screenshots. Perfect for blog posts and documentation.
 - [Chrome DevTools](https://developer.chrome.com/docs/devtools/) - Official documentation for Chrome's built-in web developer tools. Essential for debugging, profiling, and auditing.
