@@ -275,6 +275,7 @@
 
 - [Framer Motion](https://www.framer.com/motion/) - React animation library. Declarative and powerful.
 - [GSAP](https://greensock.com/gsap/) - The most powerful JavaScript animation library. Industry standard for web animations.
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - Render HTML, CSS and GSAP animations to MP4 video. Open source (Apache 2.0), with skills for AI coding agents.
 - [Lottie](https://airbnb.design/lottie/) - Render After Effects animations on the web. Perfect for complex animations.
 
 ### Data Visualization
