@@ -108,6 +108,7 @@
 - [A11y Project](https://www.a11yproject.com/) - Community-driven accessibility resource. Checklists, patterns, and best practices.
 - [Accessibility Insights](https://accessibilityinsights.io/) - Microsoft
 - [axe DevTools](https://www.deque.com/axe/devtools/) - Most comprehensive accessibility testing browser extension. Used by major companies.
+- [EAA WCAG Action](https://github.com/limbslayer5/eaa-wcag-action) - Zero-dependency CLI and GitHub Action for checking storefront HTML against 14 WCAG 2.2 AA and EU EAA accessibility rules with JSON and SARIF output.
 - [WAI-ARIA Authoring Practices](https://www.w3.org/TR/wai-aria-practices-1.1/) - Official guide to implementing ARIA. Essential for accessible components.
 - [WAVE](http://wave.webaim.org/) - Free browser extension to evaluate web accessibility. Essential tool for a11y testing.
 - [WCAG 2.1 Guidelines](https://www.w3.org/WAI/WCAG21/quickref/) - Official accessibility guidelines. The standard for web accessibility.
