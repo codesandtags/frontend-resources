@@ -211,6 +211,7 @@
 
 - [Angular CLI](https://angular.io/cli) - Command-line tool for Angular. Generates code, runs tests, and builds apps.
 - [AST Explorer](https://astexplorer.net/) - Interactive tool to explore JavaScript AST. Essential for understanding how code is parsed.
+- [Base64 Image Converter](https://base64image.org/) - Convert images to Base64 data URIs and back, entirely in the browser with no upload. Outputs ready-to-paste HTML and CSS with code examples.
 - [Can I Use](http://caniuse.com/) - Essential browser compatibility checker. Check feature support before using any CSS property.
 - [Carbon](https://carbon.now.sh/) - Create beautiful code screenshots. Perfect for blog posts and documentation.
 - [Chrome DevTools](https://developer.chrome.com/docs/devtools/) - Official documentation for Chrome's built-in web developer tools. Essential for debugging, profiling, and auditing.
