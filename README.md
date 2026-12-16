@@ -224,6 +224,7 @@
 - [JSON Viewer Tool](https://jsonviewertool.com/) - View, format, validate and convert JSON to CSV, Excel, YAML or XML in the browser.
 - [LocalTunnel](https://localtunnel.github.io/www/) - Expose localhost to the internet. Great for testing webhooks.
 - [LogRocket](https://logrocket.com/) - Session replay and frontend monitoring. See exactly what users experience.
+- [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) - Free no-login web tool to audit robots.txt rules and llms.txt access across 22 AI crawlers for any public website.
 - [MJML](https://mjml.io/) - Framework for creating responsive emails that work across all email clients. Saves hours of email debugging.
 - [NestJS](https://nestjs.com/) - Progressive Node.js framework. Great for building scalable server-side applications.
 - [ngrok](https://ngrok.com/) - Secure tunnels to localhost. More reliable than LocalTunnel.

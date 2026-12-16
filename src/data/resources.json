@@ -1887,5 +1887,15 @@
     "tags": ["react", "ui", "components", "tailwind", "library", "css"],
     "addedOn": "2025-11-15",
     "isFeatured": false
+  },
+  {
+    "id": "maxgrowth-ai-crawler-checker",
+    "title": "MaxGrowth AI Crawler Checker",
+    "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+    "description": "Free no-login web tool to audit robots.txt rules and llms.txt access across 22 AI crawlers for any public website.",
+    "category": "Utilities",
+    "tags": ["seo", "robots-txt", "llms-txt", "crawler", "tool"],
+    "addedOn": "2026-12-16",
+    "isFeatured": false
   }
 ]
