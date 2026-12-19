@@ -447,7 +447,17 @@
     "isFeatured": false
   },
   {
-    "id": "web-dev-performance",
+    "id": "accessibility-evidence-checklist",
+      "title": "Accessibility Evidence Checklist",
+      "url": "https://accessibility-evidence.netlify.app/",
+      "description": "Free web-accessibility checklist for recording checks, findings, fixes and retests.",
+      "category": "Accessibility",
+      "tags": ["accessibility", "a11y", "checklist"],
+      "addedOn": "2026-12-18",
+      "isFeatured": false
+    },
+    {
+      "id": "web-dev-performance",
     "title": "Web.dev Performance",
     "url": "https://web.dev/performance/",
     "description": "Google",
