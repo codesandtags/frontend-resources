@@ -317,6 +317,7 @@
 - [FrontendAtlas](https://frontendatlas.com/) - A step-by-step framework for answering frontend system design interview questions with clear trade-offs, state, and data flow.
 - [GraphQL](https://graphql.org/) - The official documentation for GraphQL, a query language for your APIs and a runtime for fulfilling those queries.
 - [GreatFrontend](https://www.greatfrontend.com/) - The best platform for practicing frontend system design and preparing for frontend interviews.
+- [JSPrep Pro — Build useState](https://jsprep.pro/react-polyfill-questions/usestate) - Implement a state hook in plain JavaScript and run seven browser tests covering updates, lazy initialization and independent state slots.
 - [Learn RxJS](https://www.learnrxjs.io/) - Best resource for learning RxJS. Clear explanations and examples.
 - [LeetCode](https://leetcode.com/) - Best platform for coding interview preparation. Practice algorithms and data structures.
 - [MDN Web Docs](https://developer.mozilla.org/) - The most reliable web documentation. Always accurate and up-to-date.

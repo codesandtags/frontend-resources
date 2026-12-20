@@ -1887,5 +1887,15 @@
     "tags": ["react", "ui", "components", "tailwind", "library", "css"],
     "addedOn": "2025-11-15",
     "isFeatured": false
+  },
+  {
+    "id": "jsprep-usestate",
+    "title": "JSPrep Pro — Build useState",
+    "url": "https://jsprep.pro/react-polyfill-questions/usestate",
+    "description": "Implement a state hook in plain JavaScript and run seven browser tests covering updates, lazy initialization and independent state slots.",
+    "category": "Learning",
+    "tags": ["react", "hooks", "learning", "interview"],
+    "addedOn": "2026-12-20",
+    "isFeatured": false
   }
 ]
