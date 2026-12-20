@@ -1437,6 +1437,16 @@
     "isFeatured": false
   },
   {
+    "id": "launchqa-pre-launch-website-check",
+    "title": "LaunchQA Pre-Launch Website Check",
+    "url": "https://launchqa.io/tools/pre-launch-website-check",
+    "description": "Free pre-launch check that scans up to 3 pages of a site for broken links, missing titles, noindex left on, canonical, Open Graph, image alt and mobile overflow, with no signup.",
+    "category": "Tool",
+    "tags": ["pre-launch", "qa", "seo", "launch-checklist"],
+    "addedOn": "2026-12-21",
+    "isFeatured": false
+  },
+    {
     "id": "localtunnel",
     "title": "LocalTunnel",
     "url": "https://localtunnel.github.io/www/",
