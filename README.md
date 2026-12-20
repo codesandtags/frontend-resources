@@ -254,6 +254,8 @@
 
 ### Design Systems & UI/UX
 
+- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale sprites in the browser without uploading images.
+
 - [Angular Material](https://material.angular.io/) - Material Design components for Angular. Production-ready UI components.
 - [Ant Design](https://ant.design/) - Enterprise-class UI design language. Beautiful React components.
 - [Brand Colors](https://brandcolors.net/) - Collection of official brand color palettes. Useful for client work.
