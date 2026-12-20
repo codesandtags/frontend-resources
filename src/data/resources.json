@@ -1437,7 +1437,6 @@
     "isFeatured": false
   },
   {
-    {
     "id": "launchqa-pre-launch-website-check",
     "title": "LaunchQA Pre-Launch Website Check",
     "url": "https://launchqa.io/tools/pre-launch-website-check",
@@ -1447,7 +1446,8 @@
     "addedOn": "2026-12-21",
     "isFeatured": false
   },
-    "id": "localtunnel",
+    {  
+  "id": "localtunnel",
     "title": "LocalTunnel",
     "url": "https://localtunnel.github.io/www/",
     "description": "Expose localhost to the internet. Great for testing webhooks.",
