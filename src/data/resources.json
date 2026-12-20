@@ -1437,7 +1437,7 @@
     "isFeatured": false
   },
   {
-    {"id": "localtunnel",
+    "id": "localtunnel",
     "title": "LocalTunnel",
     "url": "https://localtunnel.github.io/www/",
     "description": "Expose localhost to the internet. Great for testing webhooks.",
