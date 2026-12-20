@@ -222,6 +222,7 @@
 - [GraphQL Playground](https://www.graphql-yoga.com/) - Interactive GraphQL IDE. Test queries and explore schemas.
 - [JSON Formatter](https://jsonformatter.org/) - Format and validate JSON. Essential for API development.
 - [JSON Viewer Tool](https://jsonviewertool.com/) - View, format, validate and convert JSON to CSV, Excel, YAML or XML in the browser.
+- [LaunchQA Pre-Launch Website Check](https://launchqa.io/tools/pre-launch-website-check) - Free pre-launch check that scans up to 3 pages of a site for broken links, missing titles, noindex left on, canonical, Open Graph, image alt and mobile overflow, with no signup.
 - [LocalTunnel](https://localtunnel.github.io/www/) - Expose localhost to the internet. Great for testing webhooks.
 - [LogRocket](https://logrocket.com/) - Session replay and frontend monitoring. See exactly what users experience.
 - [MJML](https://mjml.io/) - Framework for creating responsive emails that work across all email clients. Saves hours of email debugging.
