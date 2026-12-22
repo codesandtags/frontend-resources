@@ -140,6 +140,7 @@
 
 ### React Ecosystem
 
+- [Mova UI](https://mova-ui.com/) - Open-source (MIT) library of 220+ interactive React motion components, View Transitions, and Liquid Glass controls with an offline CLI.
 - [Next.js](https://nextjs.org/) - The React framework for production. Server-side rendering, static generation, and more out of the box.
 - [React Documentation](https://react.dev/) - The new React docs are the best place to learn modern React. Interactive examples and clear explanations.
 - [React Hook Form](https://react-hook-form.com/) - Best form library for React. Minimal re-renders and great performance.
