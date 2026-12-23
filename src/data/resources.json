@@ -1117,6 +1117,16 @@
     "isFeatured": false
   },
   {
+    "id": "bklit-ui",
+    "title": "Bklit UI",
+    "url": "https://bklit.com",
+    "description": "Open-source (MIT) animated chart components for React, built with D3 and Motion and installed as source with the shadcn CLI.",
+    "category": "Data Visualization",
+    "tags": ["react", "charts", "visualization", "shadcn"],
+    "addedOn": "2026-12-23",
+    "isFeatured": false
+  },
+  {
     "id": "three-js",
     "title": "Three.js",
     "url": "https://threejs.org/",
