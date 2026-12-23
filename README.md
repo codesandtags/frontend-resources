@@ -108,6 +108,7 @@
 - [A11y Project](https://www.a11yproject.com/) - Community-driven accessibility resource. Checklists, patterns, and best practices.
 - [Accessibility Insights](https://accessibilityinsights.io/) - Microsoft
 - [axe DevTools](https://www.deque.com/axe/devtools/) - Most comprehensive accessibility testing browser extension. Used by major companies.
+- [Color Contrast Checker](https://z-ax.com/hexcolor/color-contrast-checker/) - Free in-browser WCAG 2.1 contrast ratio checker for text and background colors, with live preview and AA/AAA pass or fail for normal and large text.
 - [WAI-ARIA Authoring Practices](https://www.w3.org/TR/wai-aria-practices-1.1/) - Official guide to implementing ARIA. Essential for accessible components.
 - [WAVE](http://wave.webaim.org/) - Free browser extension to evaluate web accessibility. Essential tool for a11y testing.
 - [WCAG 2.1 Guidelines](https://www.w3.org/WAI/WCAG21/quickref/) - Official accessibility guidelines. The standard for web accessibility.
