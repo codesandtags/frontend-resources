@@ -279,6 +279,7 @@
 
 ### Data Visualization
 
+- [Bklit UI](https://bklit.com) - Open-source (MIT) animated chart components for React, built with D3 and Motion and installed as source with the shadcn CLI.
 - [Chart.js](https://www.chartjs.org/) - Simple yet flexible charting library. Great for common chart types.
 - [D3.js](https://d3js.org/) - The most powerful JavaScript library for data visualization. Steep learning curve but unmatched flexibility.
 - [Observable](https://observablehq.com/) - Interactive data visualization platform. Built by D3.js creator.
