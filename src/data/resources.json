@@ -1057,6 +1057,16 @@
     "isFeatured": false
   },
   {
+    "id": "awesome-ui-motion",
+    "title": "Awesome UI Motion",
+    "url": "https://github.com/dxstudiobiz-oss/awesome-ui-motion",
+    "description": "100 zero-dependency CSS and HTML UI motion presets with exact timing tokens and copy-ready AI porting prompts.",
+    "category": "Animation",
+    "tags": ["css", "animation", "motion", "ui"],
+    "addedOn": "2026-12-25",
+    "isFeatured": false
+  },
+  {
     "id": "css-animations-guide",
     "title": "CSS Animations Guide",
     "url": "https://learn.shayhowe.com/advanced-html-css/transitions-animations/",
