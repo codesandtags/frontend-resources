@@ -273,6 +273,7 @@
 
 ### Animation
 
+- [Awesome UI Motion](https://github.com/dxstudiobiz-oss/awesome-ui-motion) - 100 zero-dependency CSS and HTML UI motion presets with exact timing tokens and copy-ready AI porting prompts.
 - [Framer Motion](https://www.framer.com/motion/) - React animation library. Declarative and powerful.
 - [GSAP](https://greensock.com/gsap/) - The most powerful JavaScript animation library. Industry standard for web animations.
 - [Lottie](https://airbnb.design/lottie/) - Render After Effects animations on the web. Perfect for complex animations.
