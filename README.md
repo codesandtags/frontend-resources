@@ -95,7 +95,6 @@
 - [Patterns.dev](https://www.patterns.dev/) - Free online resource on design, rendering, and performance patterns for building powerful web apps. Covers JavaScript, React, Vue, and performance optimization patterns.
 - [RxJS Documentation](https://rxjs.dev/) - Official RxJS docs. Comprehensive guides and API reference.
 - [State of JS](https://stateofjs.com/) - Annual survey of JavaScript ecosystem. See what
-- [The Concise TypeScript Book](https://github.com/gibbok/typescript-book) - Free and open-source TypeScript book covering fundamentals through advanced concepts, with 10,300+ stars on GitHub.
 - [TypeHero](https://typehero.dev/) - An ultimate, in-depth course and community for mastering modern TypeScript. Great for all skill levels.
 - [TypeScript](https://www.typescriptlang.org/) - Typed superset of JavaScript. Adds type safety and better tooling.
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html) - Official TypeScript documentation. The best place to learn TypeScript.
@@ -239,6 +238,7 @@
 - [Shields.io](https://shields.io/) - Badges for GitHub projects. Add status badges to your README.
 - [StackBlitz](https://stackblitz.com/) - Online IDE powered by WebContainers. Runs Node.js in the browser.
 - [Storybook](https://storybook.js.org/) - Tool for building UI components in isolation. Essential for component-driven development.
+- [Tailwind to CSS Converter](https://alltoolsverse.com/tools/tailwind-to-css/) - Convert common Tailwind CSS utility classes into plain CSS declarations directly in the browser, with unsupported classes flagged for manual review.
 - [Transform Tools](https://transform.tools/) - Convert between formats (JSON, YAML, TypeScript, etc.). Incredibly useful.
 - [TypeScript Playground](https://www.typescriptlang.org/play) - Online TypeScript editor. Test TS code instantly.
 - [Yarn](https://yarnpkg.com/) - Fast, reliable package manager. Alternative to npm.
@@ -332,6 +332,7 @@
 
 ### Public APIs
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Remote MCP and OpenAPI endpoints exposing 60 deterministic clinical calculators, 52 evidence-based health quiz methodologies, and 134,700+ Vietnam medical facilities across 15 languages.
 - [JSONPlaceholder](https://jsonplaceholder.typicode.com/) - Fake REST API for testing. Perfect for prototypes and demos.
 - [Public APIs](https://github.com/public-apis/public-apis) - Curated list of free APIs. The best resource for finding APIs.
 - [REST Countries](https://restcountries.com/) - Free API for country data. No authentication required.

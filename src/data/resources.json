@@ -1227,6 +1227,16 @@
     "isFeatured": true
   },
   {
+    "id": "health-vietnam",
+    "title": "Health Vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "description": "Zero-auth Remote MCP and OpenAPI endpoints exposing 60 deterministic clinical calculators, 52 evidence-based health quiz methodologies, and 134,700+ Vietnam medical facilities across 15 languages.",
+    "category": "Public APIs",
+    "tags": ["api", "mcp", "health", "free"],
+    "addedOn": "2026-12-28",
+    "isFeatured": false
+  },
+  {
     "id": "jsonplaceholder",
     "title": "JSONPlaceholder",
     "url": "https://jsonplaceholder.typicode.com/",
