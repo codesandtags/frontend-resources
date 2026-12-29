@@ -239,6 +239,7 @@
 - [Shields.io](https://shields.io/) - Badges for GitHub projects. Add status badges to your README.
 - [StackBlitz](https://stackblitz.com/) - Online IDE powered by WebContainers. Runs Node.js in the browser.
 - [Storybook](https://storybook.js.org/) - Tool for building UI components in isolation. Essential for component-driven development.
+- [Tailwind to CSS Converter](https://alltoolsverse.com/tools/tailwind-to-css/) - Convert common Tailwind CSS utility classes into plain CSS declarations directly in the browser, with unsupported classes flagged for manual review.
 - [Transform Tools](https://transform.tools/) - Convert between formats (JSON, YAML, TypeScript, etc.). Incredibly useful.
 - [TypeScript Playground](https://www.typescriptlang.org/play) - Online TypeScript editor. Test TS code instantly.
 - [Yarn](https://yarnpkg.com/) - Fast, reliable package manager. Alternative to npm.
