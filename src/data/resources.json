@@ -1887,5 +1887,15 @@
     "tags": ["react", "ui", "components", "tailwind", "library", "css"],
     "addedOn": "2025-11-15",
     "isFeatured": false
+  },
+  {
+    "id": "12happy",
+    "title": "12happy",
+    "url": "https://www.12hpy.com/visual-monitoring",
+    "description": "Uptime and visual monitoring for live sites. Compares screenshots to catch pages that load but look blank or unstyled (visual checks are on paid plans).",
+    "category": "Tool",
+    "tags": ["monitoring", "visual", "uptime"],
+    "addedOn": "2026-12-30",
+    "isFeatured": false
   }
 ]

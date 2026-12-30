@@ -209,6 +209,7 @@
 
 ### Development Tools
 
+- [12happy](https://www.12hpy.com/visual-monitoring) - Uptime and visual monitoring for live sites. Compares screenshots to catch pages that load but look blank or unstyled (visual checks are on paid plans).
 - [Angular CLI](https://angular.io/cli) - Command-line tool for Angular. Generates code, runs tests, and builds apps.
 - [AST Explorer](https://astexplorer.net/) - Interactive tool to explore JavaScript AST. Essential for understanding how code is parsed.
 - [Can I Use](http://caniuse.com/) - Essential browser compatibility checker. Check feature support before using any CSS property.
