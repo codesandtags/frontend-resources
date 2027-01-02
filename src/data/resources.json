@@ -1879,6 +1879,16 @@
   "isFeatured": false
   },
   {
+    "id": "magic-ui",
+    "title": "Magic UI",
+    "url": "https://magicui.design/",
+    "description": "Animated React components you can copy into a Tailwind CSS project.",
+    "category": "UI Library",
+    "tags": ["react", "ui", "components", "tailwind", "animation"],
+    "addedOn": "2027-01-02",
+    "isFeatured": false
+  },
+  {
     "id": "shadcn",
     "title": "shadcn",
     "url": "https://ui.shadcn.com/",
