@@ -264,6 +264,7 @@
 - [Heroicons](https://heroicons.com/) - Beautiful hand-crafted SVG icons. Made by Tailwind CSS team.
 - [Lucide](https://lucide.dev/) - Beautiful icon library. Fork of Feather icons with more icons.
 - [Lukasz Adam Illustrations](https://lukaszadam.com/illustrations) - Free SVG illustrations for commercial and personal use under CC0 license. No attribution required. Perfect for websites and projects.
+- [Magic UI](https://magicui.design/) - Animated React components you can copy into a Tailwind CSS project.
 - [Mantine](https://mantine.dev/) - Full-featured React components library. Great defaults and customization.
 - [Material Design](https://m3.material.io/) - Google
 - [Pexels](https://www.pexels.com/) - Free stock photos and videos. Great alternative to Unsplash.
